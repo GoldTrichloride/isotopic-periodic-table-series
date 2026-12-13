@@ -1,0 +1,28 @@
+name: Data / Graphic Error Report
+description: Report wrong data, typo, color, diagram error
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Before submitting:** General questions go to Discussions Q&A, not here.
+        普通提问请到 Discussions 的 Q&A。
+  - type: input
+    id: item
+    attributes:
+      label: Element / Diagram
+      placeholder: e.g. Chromium, Decay chain diagram
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What is wrong
+      placeholder: Describe the error, expected correct value / appearance
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Reference source (if available)
+      placeholder: Literature, standard table, link
