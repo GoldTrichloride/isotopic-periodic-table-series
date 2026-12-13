@@ -1,0 +1,13 @@
+name: Feature / Diagram Proposal
+description: Suggest new chart, data set, visualization
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Describe the thing you want added.
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+    validations:
+      required: true
