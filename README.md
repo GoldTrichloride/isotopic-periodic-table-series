@@ -12,10 +12,10 @@
 Initial upload to GitHub, full set of academic periodic charts.
 首次上传至GitHub，全套学术周期表图集。
 
-## 📌 Update: 2026-11-01
-### ✨ 更新: 2026-11-01
-Added **Cover** — A series index artwork. It adopts the periodic table layout to list all 8 table variants, together with license, font and repository metadata.
-新增**总封面** — 系列索引图，采用周期表版式罗列全部8套图表版本，附带协议、字体与仓库元信息。
+## 📌 Update: 2027-01-02
+### ✨ 更新: 2027-01-02
+Changed the page size from A4 to A3, added final PDF outputs, and polished minor details.
+将尺寸从A4改为A3，新增pdf成品，并顺手修缮细节
 
 ## Features:
 ## 项目特性：
@@ -158,6 +158,9 @@ See the [LICENSE](./LICENSE) file for full license text.
 
 - On November 1, 2026, I added the **Cover**, the index page for this periodic table series.
 - 2026年11月1日，新增**总封面** — 系列索引图，采用周期表版式罗列全部8套图表版本，附带协议、字体与仓库元信息。
+
+- On January 2, 2027, Changed the page size from A4 to A3, added final PDF outputs.
+- 2027年1月2日，将尺寸从A4改为A3，新增pdf成品。
 
 - This series remains under continuous maintenance. Corrections and new additions will be committed to this repository.
 - 本系列项目仍在持续维护，勘误与新增内容会持续提交至本仓库。
